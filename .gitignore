@@ -1,0 +1,23 @@
+# Large Data Files
+*.csv
+processed_data.csv
+data/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDEs and System
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Agent/Brain Files
+.gemini/
+brain/
+implementation_plan.md
+task.md
+walkthrough.md
